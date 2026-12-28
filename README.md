@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/TINComply/tincomply-api-examples"><img src="https://raw.githubusercontent.com/TINComply/tincomply-api-examples/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
+<p align="center"><a href="https://www.tincomply.com/help-center/api"><img src="https://raw.githubusercontent.com/TINComply/tincomply-java/main/assets/header.svg" alt="TIN Comply Java library: IRS TIN matching, EIN lookup, sanctions screening and address validation" width="100%"></a></p>
 
 <p align="center">
   <a href="https://central.sonatype.com/artifact/com.tincomply/tincomply"><img src="https://img.shields.io/maven-central/v/com.tincomply/tincomply?label=Maven%20Central&color=008496&logo=apachemaven&logoColor=white" alt="Maven Central version"></a>
@@ -6,7 +6,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-29D96B" alt="MIT license"></a>
 </p>
 
-# tincomply for Java
+# TIN Comply for Java
 
 Official Java client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
 
