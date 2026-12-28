@@ -30,7 +30,7 @@ import java.util.Map;
  */
 public final class TinComplyClient {
     /** The library version. */
-    public static final String VERSION = "0.1.1";
+    public static final String VERSION = "0.1.2";
 
     /** The production API root. */
     public static final String DEFAULT_BASE_URL = "https://www.tincomply.com/api/v1";
