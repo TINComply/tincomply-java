@@ -30,14 +30,14 @@
   </developers>
 
   <scm>
-    <connection>scm:git:https://github.com/TINComply/tincomply.git</connection>
-    <developerConnection>scm:git:https://github.com/TINComply/tincomply.git</developerConnection>
-    <url>https://github.com/TINComply/tincomply/tree/main/java</url>
+    <connection>scm:git:https://github.com/TINComply/tincomply-java.git</connection>
+    <developerConnection>scm:git:https://github.com/TINComply/tincomply-java.git</developerConnection>
+    <url>https://github.com/TINComply/tincomply-java</url>
   </scm>
 
   <issueManagement>
     <system>GitHub</system>
-    <url>https://github.com/TINComply/tincomply/issues</url>
+    <url>https://github.com/TINComply/tincomply-java/issues</url>
   </issueManagement>
 
   <properties>

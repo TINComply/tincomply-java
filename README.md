@@ -1,5 +1,11 @@
 <p align="center"><a href="https://github.com/TINComply/tincomply"><img src="https://raw.githubusercontent.com/TINComply/tincomply/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
 
+<p align="center">
+  <a href="https://central.sonatype.com/artifact/com.tincomply/tincomply"><img src="https://img.shields.io/maven-central/v/com.tincomply/tincomply?label=Maven%20Central&color=008496&logo=apachemaven&logoColor=white" alt="Maven Central version"></a>
+  <a href="https://github.com/TINComply/tincomply-java/actions/workflows/tests.yml"><img src="https://github.com/TINComply/tincomply-java/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-29D96B" alt="MIT license"></a>
+</p>
+
 # tincomply for Java
 
 Official Java client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
@@ -102,6 +108,26 @@ mvn test
 ```
 
 The tests run against a local stub server and never call the real API.
+
+## Other languages
+
+| Language | Repository | Install |
+|---|---|---|
+| Python | [tincomply-python](https://github.com/TINComply/tincomply-python) | `pip install tincomply` |
+| JavaScript and TypeScript | [tincomply-node](https://github.com/TINComply/tincomply-node) | `npm install tincomply` |
+| .NET | [tincomply-dotnet](https://github.com/TINComply/tincomply-dotnet) | `dotnet add package TinComply` |
+| Go | [tincomply-go](https://github.com/TINComply/tincomply-go) | `go get github.com/TINComply/tincomply-go` |
+| PHP | [tincomply-php](https://github.com/TINComply/tincomply-php) | `composer require tincomply/tincomply` |
+
+Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply](https://github.com/TINComply/tincomply).
+
+## Help
+
+- API reference: https://www.tincomply.com/help-center/api
+- Get an API key: https://www.tincomply.com/signup
+- Service status: https://www.tincomply.com/status
+- Questions: dev@tincomply.com
+- Bugs in this library: [open an issue](https://github.com/TINComply/tincomply-java/issues)
 
 ## License
 
